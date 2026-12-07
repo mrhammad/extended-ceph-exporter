@@ -1,3 +1,13 @@
+> ## 📌 About this fork
+>
+> This is a fork of **[galexrt/extended-ceph-exporter](https://github.com/galexrt/extended-ceph-exporter)**, maintained by [Hammad Nasir](https://github.com/mrhammad) as part of hands-on work with **Ceph** distributed storage (deployment, development and monitoring).
+>
+> **extended-ceph-exporter is a Prometheus exporter that adds extra metrics for Ceph components, such as per-bucket and per-user usage from the RADOS Gateway (RGW / S3).**
+>
+> All credit for the original project goes to its authors and contributors. The licence is unchanged (see `LICENSE`). The original README follows below.
+
+---
+
 # extended-ceph-exporter
 
 A Prometheus exporter to provide "extended" metrics about a Ceph cluster's running components (e.g., RGW).
